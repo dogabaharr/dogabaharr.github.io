@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doğa Bahar Önen</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #faf7f2;
+    color: #1f2937;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 10%;
+  }
+  .hello {
+    font-size: 1.1rem;
+    color: #e76f51;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.8rem, 8vw, 5.5rem);
+    line-height: 1.05;
+    margin-bottom: 24px;
+  }
+  h1 span {
+    background: linear-gradient(transparent 62%, #f4a26155 62%);
+  }
+  .text {
+    max-width: 560px;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #4b5563;
+    margin-bottom: 36px;
+  }
+  .info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .box {
+    padding: 16px 22px;
+    border-radius: 14px;
+    background: #fff;
+    border: 1px solid #ece6dc;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(231, 111, 81, 0.18);
+  }
+  .box small {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #9ca3af;
+    margin-bottom: 4px;
+  }
+  .box b { font-size: 1rem; }
+  footer {
+    margin-top: 60px;
+    font-size: 0.85rem;
+    color: #9ca3af;
+  }
+</style>
+</head>
+<body>
+  <div class="hello">Merhaba, ben 👋</div>
+  <h1><span>Doğa Bahar Önen</span></h1>
+  <p class="text">
+    Bu benim kişisel web sayfam. Açık Kaynak Yazılım Geliştirme dersi
+    ödevi için GitHub Pages kullanarak oluşturdum.
+  </p>
+
+  <div class="info">
+    <div class="box"><small>Ders</small><b>ADS 352</b></div>
+    <div class="box"><small>Konu</small><b>Açık Kaynak Yazılım Geliştirme</b></div>
+    <div class="box"><small>Yayın</small><b>GitHub Pages</b></div>
+  </div>
+
+  <footer>© 2026 Doğa Bahar Önen</footer>
+</body>
+</html>
